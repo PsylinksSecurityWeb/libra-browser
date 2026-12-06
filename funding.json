@@ -1,0 +1,61 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.0.json",
+  "version": "v1.1.0",
+  "entity": {
+    "type": "organisation",
+    "role": "owner",
+    "name": "Psylinks Security Private Limited",
+    "email": "info@psylinkssecurity.com",
+    "description": "Psylinks Security Private Limited is an Indian security company that maintains Libra Browser and develops privacy-focused software. The company is publishing this manifest to make Libra Browser's funding needs transparent and discoverable. The project is open source under Apache-2.0.",
+    "webpageUrl": {
+      "url": "https://github.com/PsylinksSecurityWeb"
+    }
+  },
+  "projects": [
+    {
+      "guid": "libra-browser",
+      "name": "Libra Browser",
+      "description": "A security-focused, lightweight Windows browser released under Apache-2.0. Libra Browser blocks ads and trackers before they load, provides per-site privacy controls, and keeps browsing data local without an account, sync, or telemetry in the project's own code. The project is being improved through better UI and UX, more useful features, stronger stability, and the planned development of our own browser engine, Bauxite.",
+      "webpageUrl": {
+        "url": "https://github.com/PsylinksSecurityWeb/libra-browser"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/PsylinksSecurityWeb/libra-browser"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "browser",
+        "privacy",
+        "security",
+        "windows",
+        "end-user-software"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "maintainer-contact",
+        "type": "other",
+        "address": "mailto:info@psylinkssecurity.com",
+        "description": "Please contact the maintainer for grant, sponsorship, or bank-transfer arrangements. No private account or payment details are published in this repository."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "libra-sustainability-2027",
+        "status": "active",
+        "name": "Libra Browser sustainability and security",
+        "description": "Requested support for the next 12 months to improve Libra Browser's UI and UX, add and improve features, make the browser more stable while keeping it lightweight, and begin development of our own browser engine, Bauxite. The request is for the project's public development, not for exclusive licensing or private features.",
+        "amount": 100000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "maintainer-contact"
+        ]
+      }
+    ]
+  }
+}

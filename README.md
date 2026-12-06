@@ -150,6 +150,9 @@ Or open `LibraBrowser/LibraBrowser.vcxproj` and build **Release | x64**. Output:
 ## Roadmap
 Settings groups and search, sensor and permission notices, offline spelling help, offline voice search, upstream proxy support for VPN and proxy users, code signing.
 
+## Funding
+Libra Browser's public funding needs are described in [`funding.json`](funding.json), using the [funding.json](https://fundingjson.org/) format. See [`FUNDING.md`](FUNDING.md) for the current request, intended use of funds, transparency notes, and FLOSS/fund submission link.
+
 ## FAQ
 **Is it open source?** Yes. Libra Browser is released under Apache-2.0. You may modify and redistribute it under the license terms; preserve the required copyright and NOTICE information.
 
